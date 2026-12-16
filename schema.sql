@@ -18,7 +18,7 @@ CREATE TABLE hosts(
     calculated_host_listings_count INTEGER
 );
 
--- tabelle unterkünfte
+-- tabelle listings (unterkünfte)
 CREATE TABLE listings (
     id BIGINT PRIMARY KEY,
     name TEXT,
